@@ -29,7 +29,7 @@ Welcome to the comprehensive knowledge base for Data Engineering, Cloud Infrastr
   *Azure Data Factory (ADF), Synapse Analytics, Event Hubs, and Cosmos DB.*
 * **[[Azure Cloud Infrastructure Architect]]**  
   *VNET peering, IAM, security, cost optimization, and enterprise landing zones.*
-* **[[Snowflake Master Architecture & En...]]**  
+* **[[Snowflake Master Architecture & Engineering]]**  
   *Virtual warehouses, time travel, zero-copy cloning, clustering, and data sharing.*
 
 ---
