@@ -7,7 +7,7 @@ Welcome to the comprehensive knowledge base for Data Engineering, Cloud Infrastr
 ## 📚 Core Learning Tracks & Modules
 
 ### 🔹 Apache Spark & Hadoop
-* **[[Apache Hadoop Data Engineer & Arc...]]**  
+* **[[Apache Hadoop Data Engineer & Architect]]**  
   *Core distributed storage, MapReduce concepts, ecosystem tools, and cluster fundamentals.*
 
 ---
