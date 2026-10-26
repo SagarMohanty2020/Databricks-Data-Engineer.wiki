@@ -35,7 +35,7 @@ Welcome to the comprehensive knowledge base for Data Engineering, Cloud Infrastr
 ---
 
 ### 🔹 Soft Skills & Leadership
-* **[[Behavioral & Cross-Role Master]]**  
+* **[[Behavioral & Cross‐Role Master]]**  
   *STAR-method stories, stakeholder management, conflict resolution, and leadership principles.*
 
 ---
