@@ -1,7 +1,3 @@
-# Data Engineering & Databricks (Questions 1 – 71)
-
----
-
 ## SECTION A: Apache Spark and PySpark
 
 ### 1. Explain Spark architecture, including the driver, executors, jobs, stages, tasks, and DAG scheduler.
