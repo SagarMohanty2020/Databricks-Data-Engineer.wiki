@@ -9,12 +9,6 @@ Welcome to the comprehensive knowledge base for Data Engineering, Cloud Infrastr
 
 ## 📚 Core Learning Tracks & Modules
 
-### 🔹 Apache Spark & Hadoop
-* **[[Apache Hadoop Data Engineer & Architect]]**  
-  *Core distributed storage, MapReduce concepts, ecosystem tools, and cluster fundamentals.*
-
----
-
 ### 🔹 Databricks & Lakehouse
 * **[[Databricks Data Engineer]]**  
   *PySpark, Delta Lake, Lakehouse architecture, ETL pipelines, and Structured Streaming.*
@@ -27,13 +21,20 @@ Welcome to the comprehensive knowledge base for Data Engineering, Cloud Infrastr
 
 ---
 
+### 🔹 Apache Hadoop & Snowflake
+* **[[Apache Hadoop Data Engineer & Architect]]**  
+  *Core distributed storage, MapReduce concepts, ecosystem tools, and cluster fundamentals.*
+
+* **[[Snowflake Master Architecture & Engineering]]**  
+  *Virtual warehouses, time travel, zero-copy cloning, clustering, and data sharing.*
+---
+
 ### 🔹 Cloud & Modern Data Stack
 * **[[Azure Data Engineer]]**  
   *Azure Data Factory (ADF), Synapse Analytics, Event Hubs, and Cosmos DB.*
 * **[[Azure Cloud Infrastructure Architect]]**  
   *VNET peering, IAM, security, cost optimization, and enterprise landing zones.*
-* **[[Snowflake Master Architecture & Engineering]]**  
-  *Virtual warehouses, time travel, zero-copy cloning, clustering, and data sharing.*
+
 
 ---
 
