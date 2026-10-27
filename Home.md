@@ -55,7 +55,7 @@ Welcome to the comprehensive knowledge base for Data Engineering, Cloud Infrastr
 ---
 
 ### 🎯 Leadership & Career Excellence
-* **[[Behavioral & Cross-Role Master]]**
+* **[[Behavioral & Cross‐Role Master]]**
   * *Executive communication, architecture dispute resolution, STAR-method leadership stories, technical debt prioritization, and mentoring.*
 
 ---
@@ -79,4 +79,4 @@ Welcome to the comprehensive knowledge base for Data Engineering, Cloud Infrastr
 | 13 | **Data Warehouse** | [[Snowflake Master Architecture & Engineering]] | Virtual Warehouses, Time Travel, Zero-Copy Clone |
 | 14 | **Artificial Intelligence** | [[AI Engineer Technical Reference Guide]] | Model Lifecycle, Embeddings, Prompt Tuning |
 | 15 | **Artificial Intelligence** | [[AI Architecture Master Playbook]] | Multi-Agent Orchestration, Guardrails, Evaluation |
-| 16 | **Leadership** | [[Behavioral & Cross-Role Master]] | System Design Trade-offs, STAR Scenarios, Mentorship |
+| 16 | **Leadership** | [[Behavioral & Cross‐Role Master]] | System Design Trade-offs, STAR Scenarios, Mentorship |
