@@ -1,4 +1,4 @@
-# Azure Cloud Infrastructure Architect / Engineer - 10+ Years Enterprise Handbook (Questions 1 – 68)
+# Azure Cloud Solution Architect / Engineer - 10+ Years Enterprise Handbook (Questions 1 – 68)
 
 ## SECTION A: Azure Architecture and Networking
 
