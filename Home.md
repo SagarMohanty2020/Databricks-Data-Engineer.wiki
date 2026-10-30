@@ -18,6 +18,18 @@ Welcome to the comprehensive knowledge base for Data Engineering, Cloud Infrastr
 
 ---
 
+### 🐘 Big Data & Modern Data Warehousing
+- **[[Apache Hadoop Data Engineer & Architect]]**
+  * *Distributed storage (HDFS), MapReduce execution, YARN resource management, Hive metastore, and on-prem to cloud migration.*
+
+- **[[Snowflake Master Architecture & Engineering]]**
+  * *Multi-cluster shared data architecture, virtual warehouses, Time Travel, zero-copy cloning, micro-partitioning, and Secure Data Sharing.*
+
+- **[[Enterprise Data Engineering & Architecture]]**
+  * *Large-scale distributed systems, metadata-driven ingestion frameworks, stream vs batch trade-offs, enterprise CDC, schema registry, lakehouse table formats (Iceberg/Delta), and high-availability design.*
+
+---
+
 ### ☁️ Amazon Web Services (AWS) Track
 - **[[AWS Data Engineering Master Guide]]**
   * *S3 lakehouse design, AWS Glue, EMR Spark optimization, Redshift MPP warehousing, Kinesis streaming, and Lake Formation security.*
@@ -38,23 +50,9 @@ Welcome to the comprehensive knowledge base for Data Engineering, Cloud Infrastr
 
 ---
 
-### 🌐 Google Cloud Platform (GCP) Track
+### 🌐 Google Cloud Data Platform (GCP)
 - **[[GCP Data Platform Lead Architect]]**
   * *BigQuery enterprise warehousing & slot management, Cloud Composer orchestration, Dataflow streaming pipelines, Dataproc, Dataplex governance, and hybrid cloud FinOps.*
-
----
-
-### 🏛️ Core Architecture & Distributed Systems
-- **[[Enterprise Data Engineering & Architecture]]**
-  * *Large-scale distributed systems, metadata-driven ingestion frameworks, stream vs batch trade-offs, enterprise CDC, schema registry, lakehouse table formats (Iceberg/Delta), and high-availability design.*
-
----
-
-### 🐘 Big Data & Modern Data Warehousing
-- **[[Apache Hadoop Data Engineer & Architect]]**
-  * *Distributed storage (HDFS), MapReduce execution, YARN resource management, Hive metastore, and on-prem to cloud migration.*
-- **[[Snowflake Master Architecture & Engineering]]**
-  * *Multi-cluster shared data architecture, virtual warehouses, Time Travel, zero-copy cloning, micro-partitioning, and Secure Data Sharing.*
 
 ---
 
