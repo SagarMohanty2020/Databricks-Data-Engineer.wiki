@@ -67,5 +67,8 @@ Welcome to the comprehensive knowledge base for Data Engineering, Cloud Infrastr
 ### 🎯 Leadership & Career Excellence
 - **[[Behavioral & Cross‐Role Master]]**
   * *Executive communication, architecture dispute resolution, STAR-method leadership stories, technical debt prioritization, and mentoring.*
+- **[[NISM Series XV: Research Analyst]]**
+  * *NISM RA.*
+
 
 ---
