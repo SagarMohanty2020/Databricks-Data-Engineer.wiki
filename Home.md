@@ -24,16 +24,6 @@ Welcome to the comprehensive knowledge base for Solution Architect of Data, Anal
 ---
 ### 🤖 Solution Architect: Data, Analytics & AI
 
-- **[[Enterprise Data Engineering & Architecture]]**
-  * *Large-scale distributed systems, metadata-driven ingestion frameworks, stream vs batch trade-offs, enterprise CDC, schema registry, lakehouse table formats (Iceberg/Delta), and high-availability design.*
-
-- **[[AI Engineer Technical Reference Guide]]**
-  * *LLM engineering, embeddings, reranking algorithms, structured outputs, fine-tuning vs RAG, and latency/token cost optimization.*
-- **[[AI Architecture Master Playbook]]**
-  * *Enterprise Agentic systems, multi-agent frameworks, human-in-the-loop governance, vector index sizing, guardrails, and auditability.*
-
-### 🤖 Solution Architect: Data, Analytics & AI
-
 * [Enterprise Data Engineering & Architecture](Enterprise-Data-Engineering-&-Architecture)
   * *Large-scale distributed systems, metadata-driven ingestion frameworks, stream vs batch trade-offs, enterprise CDC, schema registry, lakehouse table formats (Iceberg/Delta), and high-availability design.*
 * [AI Engineer Technical Reference Guide](AI-Engineer-Technical-Reference-Guide)
