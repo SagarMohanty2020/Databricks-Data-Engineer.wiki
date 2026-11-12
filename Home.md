@@ -1,6 +1,4 @@
-# 🚀 Databricks & Cloud Data Engineering Master Wiki
-
-Welcome to the comprehensive knowledge base for Data Engineering, Cloud Infrastructure, AI Architecture, and Technical Interview Preparation.
+Welcome to the comprehensive knowledge base for Solution Architect of Data, Analytics & AI
 
 ---
 
@@ -16,8 +14,6 @@ Welcome to the comprehensive knowledge base for Data Engineering, Cloud Infrastr
 - **[[Azure Databricks Data Architect]]**
   * *Secure cloud landing zones, private endpoints, DR strategies, and multi-workspace enterprise architectures.*
 
----
-
 ### 🐘 Big Data & Modern Data Warehousing
 - **[[Apache Hadoop Data Engineer & Architect]]**
   * *Distributed storage (HDFS), MapReduce execution, YARN resource management, Hive metastore, and on-prem to cloud migration.*
@@ -30,6 +26,14 @@ Welcome to the comprehensive knowledge base for Data Engineering, Cloud Infrastr
 
 ---
 
+
+### 🤖 AI Engineering & Architecture Specialization
+- **[[AI Engineer Technical Reference Guide]]**
+  * *LLM engineering, embeddings, reranking algorithms, structured outputs, fine-tuning vs RAG, and latency/token cost optimization.*
+- **[[AI Architecture Master Playbook]]**
+  * *Enterprise Agentic systems, multi-agent frameworks, human-in-the-loop governance, vector index sizing, guardrails, and auditability.*
+
+---
 ### ☁️ Amazon Web Services (AWS) Track
 - **[[AWS Data Engineering Master Guide]]**
   * *S3 lakehouse design, AWS Glue, EMR Spark optimization, Redshift MPP warehousing, Kinesis streaming, and Lake Formation security.*
@@ -37,8 +41,6 @@ Welcome to the comprehensive knowledge base for Data Engineering, Cloud Infrastr
   * *Multi-account landing zones (Control Tower), Transit Gateway networking, high availability, cross-region DR, and Well-Architected Framework.*
 - **[[AWS AI Engineer & AI Architect]]**
   * *Production GenAI, Amazon Bedrock, SageMaker AI, enterprise RAG patterns, Agentic AI, vector databases, and MLOps pipelines.*
-
----
 
 ### 🔷 Microsoft Azure Track
 - **[[Azure Data Engineer]]**
@@ -48,19 +50,9 @@ Welcome to the comprehensive knowledge base for Data Engineering, Cloud Infrastr
 - **[[Azure AI Architecture]]**
   * *Azure OpenAI service, AI Search (vector/hybrid search), enterprise RAG, Azure Machine Learning, and prompt flow orchestration.*
 
----
-
 ### 🌐 Google Cloud Data Platform (GCP)
 - **[[GCP Data Platform Lead Architect]]**
   * *BigQuery enterprise warehousing & slot management, Cloud Composer orchestration, Dataflow streaming pipelines, Dataproc, Dataplex governance, and hybrid cloud FinOps.*
-
----
-
-### 🤖 AI Engineering & Architecture Specialization
-- **[[AI Engineer Technical Reference Guide]]**
-  * *LLM engineering, embeddings, reranking algorithms, structured outputs, fine-tuning vs RAG, and latency/token cost optimization.*
-- **[[AI Architecture Master Playbook]]**
-  * *Enterprise Agentic systems, multi-agent frameworks, human-in-the-loop governance, vector index sizing, guardrails, and auditability.*
 
 ---
 
