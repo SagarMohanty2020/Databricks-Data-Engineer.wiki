@@ -32,6 +32,29 @@ Welcome to the comprehensive knowledge base for Solution Architect of Data, Anal
 - **[[AI Architecture Master Playbook]]**
   * *Enterprise Agentic systems, multi-agent frameworks, human-in-the-loop governance, vector index sizing, guardrails, and auditability.*
 
+### 🤖 Solution Architect: Data, Analytics & AI
+
+* [Enterprise Data Engineering & Architecture](Enterprise-Data-Engineering-&-Architecture)
+  * *Large-scale distributed systems, metadata-driven ingestion frameworks, stream vs batch trade-offs, enterprise CDC, schema registry, lakehouse table formats (Iceberg/Delta), and high-availability design.*
+* [AI Engineer Technical Reference Guide](AI-Engineer-Technical-Reference-Guide)
+  * *LLM engineering, embeddings, reranking algorithms, structured outputs, fine-tuning vs RAG, and latency/token cost optimization.*
+* [AI Architecture Master Playbook](AI-Architecture-Master-Playbook)
+  * *Enterprise Agentic systems, multi-agent frameworks, human-in-the-loop governance, vector index sizing, guardrails, and auditability.*
+* [Enterprise Data Architecture & Governance](Enterprise-Data-Architecture-&-Governance)
+  * *DAMA-DMBOK, Data Mesh, Data Fabric, MDM, data lineage, metadata management, data quality, and regulatory compliance using Microsoft Purview, Collibra, Alation, Informatica MDM/EDC, Erwin, SAP MDG, Ataccama, Apache Atlas, and Talend.*
+* [Enterprise DevOps Architecture & Tools](Enterprise-DevOps-Architecture-&-Tools)
+  * *CI/CD, Infrastructure as Code (IaC), GitOps, platform engineering, Kubernetes, containerization, DevSecOps, and observability using Git, GitHub/GitLab/Bitbucket, Jenkins, Azure DevOps, GitHub Actions, Terraform, Ansible, Docker, ArgoCD, SonarQube, Nexus, Artifactory, Prometheus, and Grafana.*
+* [Enterprise AI-Powered Data Engineering, Analytics, BI & DevOps](Enterprise-AI-Powered-Data-Engineering,-Analytics,-BI-&-DevOps)
+  * *AI-assisted data engineering, AI-powered ETL/ELT, intelligent data quality, enterprise copilots, AIOps, DataOps, and MLOps using Databricks Mosaic AI, Azure AI Foundry, Microsoft Fabric Copilot, Azure OpenAI, MLflow, LangSmith, PromptFlow, dbt, Airflow, Dataiku, DataRobot, and Power BI Copilot.*
+* [Enterprise AI/ML & Data Science](Enterprise-AI-ML-&-Data-Science)
+  * *Machine Learning, Deep Learning, GenAI, LLMs, RAG, Agentic AI, NLP, Computer Vision, time series forecasting, MLOps, and Responsible AI using Azure ML, AWS SageMaker, GCP Vertex AI, MLflow, Kubeflow, Feast, PyTorch, TensorFlow, Scikit-learn, LangChain, LlamaIndex, CrewAI, AutoGen, Weaviate, and Pinecone.*
+* [Enterprise Security, FinOps & AI Governance](Enterprise-Security,-FinOps-&-AI-Governance)
+  * *Zero Trust architecture, IAM, RBAC/ABAC, cloud/data security, cloud cost optimization, and AI risk/model governance using Microsoft Entra ID, Azure Key Vault, AWS KMS, HashiCorp Vault, Okta, CrowdStrike, Microsoft Defender, Prisma Cloud, FinOps Toolkit, Azure Cost Management, AWS Cost Explorer, and Databricks Unity Catalog.*
+* [Enterprise BFSI Risk Analytics](Enterprise-BFSI-Risk-Analytics)
+  * *Credit, market, liquidity, and operational risk, fraud analytics, AML/KYC, Basel III/IV, IFRS 9, stress testing, and treasury analytics using Python, SAS, SQL, Snowflake, Databricks, Power BI, Tableau, Moody's Analytics, FICO, Murex, Calypso, and Alteryx.*
+* [Enterprise Customer Analytics](Enterprise-Customer-Analytics)
+  * *Customer 360, CDP, segmentation, CLV, acquisition/retention, churn prediction, journey analytics, personalization, omnichannel, VoC, campaign/loyalty analytics, and marketing attribution using Salesforce Data Cloud and Microsoft Dynamics 365 Customer Insights.*
+
 ---
 ### ☁️ Amazon Web Services (AWS) Track
 - **[[AWS Data Engineering Master Guide]]**
