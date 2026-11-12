@@ -14,7 +14,7 @@ Welcome to the comprehensive knowledge base for Solution Architect of Data, Anal
 - **[[Azure Databricks Data Architect]]**
   * *Secure cloud landing zones, private endpoints, DR strategies, and multi-workspace enterprise architectures.*
 
-### 🐘 Big Data & Modern Data Warehousing
+### 🐘 Big Data & Data Warehousing
 - **[[Apache Hadoop Data Engineer & Architect]]**
   * *Distributed storage (HDFS), MapReduce execution, YARN resource management, Hive metastore, and on-prem to cloud migration.*
 
