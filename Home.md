@@ -22,10 +22,11 @@ Welcome to the comprehensive knowledge base for Solution Architect of Data, Anal
   * *Multi-cluster shared data architecture, virtual warehouses, Time Travel, zero-copy cloning, micro-partitioning, and Secure Data Sharing.*
 
 ---
+### 🤖 Solution Architect: Data, Analytics & AI
+
 - **[[Enterprise Data Engineering & Architecture]]**
   * *Large-scale distributed systems, metadata-driven ingestion frameworks, stream vs batch trade-offs, enterprise CDC, schema registry, lakehouse table formats (Iceberg/Delta), and high-availability design.*
 
-### 🤖 AI Engineering & Architecture Specialization
 - **[[AI Engineer Technical Reference Guide]]**
   * *LLM engineering, embeddings, reranking algorithms, structured outputs, fine-tuning vs RAG, and latency/token cost optimization.*
 - **[[AI Architecture Master Playbook]]**
