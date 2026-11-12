@@ -21,11 +21,9 @@ Welcome to the comprehensive knowledge base for Solution Architect of Data, Anal
 - **[[Snowflake Master Architecture & Engineering]]**
   * *Multi-cluster shared data architecture, virtual warehouses, Time Travel, zero-copy cloning, micro-partitioning, and Secure Data Sharing.*
 
+---
 - **[[Enterprise Data Engineering & Architecture]]**
   * *Large-scale distributed systems, metadata-driven ingestion frameworks, stream vs batch trade-offs, enterprise CDC, schema registry, lakehouse table formats (Iceberg/Delta), and high-availability design.*
-
----
-
 
 ### 🤖 AI Engineering & Architecture Specialization
 - **[[AI Engineer Technical Reference Guide]]**
