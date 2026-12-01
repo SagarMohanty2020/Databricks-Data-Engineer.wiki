@@ -14,12 +14,14 @@ Welcome to the comprehensive knowledge base for Solution Architect of Data, Anal
 - **[[Azure Databricks Data Architect]]**
   * *Secure cloud landing zones, private endpoints, DR strategies, and multi-workspace enterprise architectures.*
 
-### 🐘 Big Data & Data Warehousing
-- **[[Apache Hadoop Data Engineer & Architect]]**
-  * *Distributed storage (HDFS), MapReduce execution, YARN resource management, Hive metastore, and on-prem to cloud migration.*
+### 🔷 Microsoft Azure Track
+- **[[Azure Data Engineer]]**
+  * *Azure Synapse Analytics, Azure Data Factory (ADF), Event Hubs, Stream Analytics, Cosmos DB, and Delta Lake pipelines.*
+- **[[Azure Cloud Solution Architect]]**
+  * *Enterprise cloud adoption framework (CAF), Azure virtual WAN, Hub-Spoke topology, governance, and business continuity.*
+- **[[Azure AI Architecture]]**
+  * *Azure OpenAI service, AI Search (vector/hybrid search), enterprise RAG, Azure Machine Learning, and prompt flow orchestration.*
 
-- **[[Snowflake Master Architecture & Engineering]]**
-  * *Multi-cluster shared data architecture, virtual warehouses, Time Travel, zero-copy cloning, micro-partitioning, and Secure Data Sharing.*
 
 ---
 ### 🤖 Solution Architect: Data, Analytics & AI
@@ -46,6 +48,14 @@ Welcome to the comprehensive knowledge base for Solution Architect of Data, Anal
   * *Customer 360, CDP, segmentation, CLV, acquisition/retention, churn prediction, journey analytics, personalization, omnichannel, VoC, campaign/loyalty analytics, and marketing attribution using Salesforce Data Cloud and Microsoft Dynamics 365 Customer Insights.*
 
 ---
+### 🐘 Big Data & Data Warehousing
+- **[[Apache Hadoop Data Engineer & Architect]]**
+  * *Distributed storage (HDFS), MapReduce execution, YARN resource management, Hive metastore, and on-prem to cloud migration.*
+
+- **[[Snowflake Master Architecture & Engineering]]**
+  * *Multi-cluster shared data architecture, virtual warehouses, Time Travel, zero-copy cloning, micro-partitioning, and Secure Data Sharing.*
+---
+
 ### ☁️ Amazon Web Services (AWS) Track
 - **[[AWS Data Engineering Master Guide]]**
   * *S3 lakehouse design, AWS Glue, EMR Spark optimization, Redshift MPP warehousing, Kinesis streaming, and Lake Formation security.*
@@ -54,13 +64,6 @@ Welcome to the comprehensive knowledge base for Solution Architect of Data, Anal
 - **[[AWS AI Engineer & AI Architect]]**
   * *Production GenAI, Amazon Bedrock, SageMaker AI, enterprise RAG patterns, Agentic AI, vector databases, and MLOps pipelines.*
 
-### 🔷 Microsoft Azure Track
-- **[[Azure Data Engineer]]**
-  * *Azure Synapse Analytics, Azure Data Factory (ADF), Event Hubs, Stream Analytics, Cosmos DB, and Delta Lake pipelines.*
-- **[[Azure Cloud Solution Architect]]**
-  * *Enterprise cloud adoption framework (CAF), Azure virtual WAN, Hub-Spoke topology, governance, and business continuity.*
-- **[[Azure AI Architecture]]**
-  * *Azure OpenAI service, AI Search (vector/hybrid search), enterprise RAG, Azure Machine Learning, and prompt flow orchestration.*
 
 ### 🌐 Google Cloud Data Platform (GCP)
 - **[[GCP Data Platform Lead Architect]]**
