@@ -21,6 +21,9 @@ Welcome to the comprehensive knowledge base for Solution Architect of Data, Anal
   * *Enterprise cloud adoption framework (CAF), Azure virtual WAN, Hub-Spoke topology, governance, and business continuity.*
 - **[[Azure AI Architecture]]**
   * *Azure OpenAI service, AI Search (vector/hybrid search), enterprise RAG, Azure Machine Learning, and prompt flow orchestration.*
+- **[[Data Science, Machine Learning & Production AI Study Guide]]**
+  * *Principal Data Science, Machine Learning & Production AI Study Guide.*
+
 
 
 ---
